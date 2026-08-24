@@ -1,0 +1,9 @@
+# Legacy files with known lint debt, excluded temporarily from flake8 parity gate.
+# Keep this list shrinking over time; avoid adding new files without review.
+
+src/trading_system/models/model_validator.py
+src/trading_system/models/runtime_predictor.py
+src/trading_system/notifications/notification_manager.py
+src/trading_system/sentiment/sentiment_analyzer.py
+src/trading_system/utils/fix_yfinance_data.py
+tests/integration/test_trading_system.py
