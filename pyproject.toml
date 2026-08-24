@@ -77,10 +77,10 @@ all = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/yourorg/intelligent-trading-system"
+Homepage = "https://github.com/HarithaaT/Main_Project"
 Documentation = "https://intelligent-trading-system.readthedocs.io"
-Repository = "https://github.com/yourorg/intelligent-trading-system.git"
-Issues = "https://github.com/yourorg/intelligent-trading-system/issues"
+Repository = "https://github.com/HarithaaT/Main_Project.git"
+Issues = "https://github.com/HarithaaT/Main_Project/issues"
 
 [tool.setuptools]
 package-dir = {"" = "src"}

@@ -172,8 +172,8 @@ How would you implement this?
 ## Questions?
 
 - Check the [Documentation](docs/README.md)
-- Review existing [Issues](https://github.com/yourorg/intelligent-trading-system/issues)
-- Start a [Discussion](https://github.com/yourorg/intelligent-trading-system/discussions)
+- Review existing [Issues](https://github.com/HarithaaT/Main_Project/issues)
+- Start a [Discussion](https://github.com/HarithaaT/Main_Project/discussions)
 
 ## License
 
